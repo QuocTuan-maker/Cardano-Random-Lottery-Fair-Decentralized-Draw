@@ -1,0 +1,7 @@
+# Ignore sensitive files
+*.key
+*.secret
+*.env
+*.pem
+node_modules/
+dist/
