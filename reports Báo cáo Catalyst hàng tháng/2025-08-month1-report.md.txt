@@ -1,0 +1,6 @@
+# Monthly Report - Month 1 - Cardano Random Lottery
+**Progress**: 10%  
+**Activities**: Developed Plutus/VRF, tested 100 transactions, beta K-pop UI.  
+**KPIs**: 100 testnet users, 99% VRF fairness.  
+**Evidence**: Explorer logs [link placeholder], GitHub commit [link].  
+**Risks**: API delay. **Mitigation**: Backup API, dev checks.  

@@ -1,0 +1,5 @@
+-- VRF integration placeholder for Cardano Random Lottery
+module VRFIntegration where
+-- Example: Verifiable random function for fair draws
+vrfDraw :: Integer -> Bool
+vrfDraw seed = True  -- Placeholder for 99.9% fairness

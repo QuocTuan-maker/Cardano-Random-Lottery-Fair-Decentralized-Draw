@@ -1,0 +1,5 @@
+# Catalyst Progress Overview - Cardano Random Lottery
+**Budget**: 100K ADA (~$80,000 at $0.8/ADA, 14/08/2025)  
+**Timeline**: 12 months, 3 milestones (M1: 1-4, M2: 5-8, M3: 9-12).  
+**KPIs**: +10K-20K users/month, +$500K-$1M TVL, +5K-15K transactions/day, 2K surveys (60% awareness), 500K-1M TikTok views.  
+**Reports**: Monthly updates in /reports, Issues/Releases, explorer metrics.  

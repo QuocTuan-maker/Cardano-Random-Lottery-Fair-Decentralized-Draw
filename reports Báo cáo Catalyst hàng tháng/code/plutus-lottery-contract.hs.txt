@@ -1,0 +1,6 @@
+-- Plutus contract for Cardano Random Lottery
+module Lottery where
+-- Auto-payout logic (50-55% pool, ~3.5 ADA secondary prize)
+payout :: Integer -> Integer
+payout bet = bet * 55 `div` 100  -- 55% payout
+-- Placeholder for bet/payout logic

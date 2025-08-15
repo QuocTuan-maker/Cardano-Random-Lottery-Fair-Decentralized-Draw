@@ -1,0 +1,5 @@
+-- DAO governance placeholder for Cardano Random Lottery
+module DAOGovernance where
+-- Example: Voting logic for rule changes
+voteRule :: Integer -> Bool
+voteRule vote = vote > 80  -- Placeholder for 80% participation
